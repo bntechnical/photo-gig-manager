@@ -1,0 +1,18 @@
+# Dropbox token — never commit this
+config.json
+
+# Old token file — never commit this either
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS junk
+.DS_Store
+
+# PyInstaller build output (if you package as a .app later)
+build/
+dist/
+*.spec
